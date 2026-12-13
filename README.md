@@ -98,9 +98,10 @@ Learn more in [PEP 750](https://peps.python.org/pep-0750/).
 
 ### Database & SQL
 
-- [sql-tstring](https://github.com/pgjones/sql-tstring) - Safe SQL query building with t-strings, including optional clause rewriting and dialect support (`pip install sql-tstring`)
-- [t-sql](https://pypi.org/project/t-sql/) - Lightweight SQL templating that turns t-strings into parameterized queries, supporting qmark, numeric, named, format, and pyformat styles on Python 3.14+
 - [psycopg 3 template string queries](https://www.psycopg.org/psycopg3/docs/basic/tstrings.html) - Template string query execution in psycopg 3.3, supporting parameterized queries with t-strings (`pip install psycopg[binary]`)
+- [sql-tstring](https://github.com/pgjones/sql-tstring) - Safe SQL query building with t-strings, including optional clause rewriting and dialect support (`pip install sql-tstring`)
+- [SQLAlchemy 2.1](https://docs.sqlalchemy.org/en/21/changelog/migration_21.html#template-string-t-string-support-for-python-3-14) - `tstring()` builds SQL from Python 3.14+ t-strings, binding Python values as parameters and embedding SQLAlchemy expressions.
+- [t-sql](https://pypi.org/project/t-sql/) - Lightweight SQL templating that turns t-strings into parameterized queries, supporting qmark, numeric, named, format, and pyformat styles on Python 3.14+
 
 ### HTML
 
